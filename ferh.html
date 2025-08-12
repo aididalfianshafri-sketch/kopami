@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botsonic Chatbot</title>
+</head>
+<body>
+  <h2 style="text-align:center;">Welcome to the Chatbot</h2>
+  <p style="text-align:center;">Click the button at the bottom right to start chatting.</p>
+
+  <script>
+    (function (w, d, s, o, f, js, fjs) {
+      w["botsonic_widget"] = o;
+      w[o] =
+        w[o] ||
+        function () {
+          (w[o].q = w[o].q || []).push(arguments);
+        };
+      (js = d.createElement(s)), (fjs = d.getElementsByTagName(s)[0]);
+      js.id = o;
+      js.src = f;
+      js.async = 1;
+      fjs.parentNode.insertBefore(js, fjs);
+    })(
+      window,
+      document,
+      "script",
+      "Botsonic",
+      "https://widget.botsonic.com/CDN/botsonic.min.js"
+    );
+    Botsonic("init", {
+      serviceBaseUrl: "https://api-bot.writesonic.com",
+      token: "95516a89-8c10-4280-b798-34c69cbf6aae",
+    });
+  </script>
+</body>
+</html>
